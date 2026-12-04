@@ -25,7 +25,8 @@
 ## @param percent_smoothcurve If select_variables_by smoothcurve, then it is robust
 ## @param Var_option quantile or smoothcurve
 #' @param ... Pass additional arguments
-#' @import splines glmnet pROC magrittr foreach doParallel graphics parallel psych
+#' @import splines glmnet magrittr foreach doParallel graphics parallel psych
+#' @rawNamespace import(pROC, except = c(polygon, arrows))
 #' @importFrom randomForest randomForest
 #' @importFrom ranger ranger
 #' @importFrom grDevices colorRampPalette dev.off png
